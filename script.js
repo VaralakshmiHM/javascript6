@@ -460,8 +460,622 @@
 
 
 
+//task day4
 
 
+// Task 1: Employee Management System
+
+// let employees = [
+//     {
+//         name: "Naveen",
+//         id: 101,
+//         salary: 30000
+//     },
+//     {
+//         name: "John",
+//         id: 102,
+//         salary: 60000
+//     }
+// ];
+
+// for(let emp of employees){
+//     console.log("Name:", emp.name);
+//     console.log("ID:", emp.id);
+//     console.log("Salary:", emp.salary);
+
+//     if(emp.salary > 30000){
+//         console.log("Employee Eligible For Bonus");
+//     }else{
+//         console.log("Employee Not Eligible For Bonus");
+//     }
+// }
+
+
+
+
+// Task 2: Student Result Portal
+
+// let m1 = 95;
+// let m2 = 88;
+// let m3 = 90;
+
+// let total = m1 + m2 + m3;
+// let percentage = total / 3;
+
+// console.log("Total:", total);
+// console.log("Percentage:", percentage);
+
+// if(percentage >= 90){
+//     console.log("Grade A+");
+// }
+// else if(percentage >= 80){
+//     console.log("Grade A");
+// }
+// else if(percentage >= 70){
+//     console.log("Grade B");
+// }
+// else if(percentage >= 60){
+//     console.log("Grade C");
+// }
+// else{
+//     console.log("Fail");
+// }
+
+
+
+
+
+// Task 3: E-Commerce Cart
+
+// let products = [
+//     {name:"Laptop", price:50000},
+//     {name:"Mouse", price:1000},
+//     {name:"Keyboard", price:2000}
+// ];
+
+// function calculateBill(){
+//     let totalBill = 0;
+
+//     for(let product of products){
+//         totalBill += product.price;
+//     }
+
+//     console.log("Total Bill:", totalBill);
+
+//     if(totalBill > 5000){
+//         let discount = totalBill * 0.10;
+//         let finalBill = totalBill - discount;
+
+//         console.log("Discount:", discount);
+//         console.log("Final Bill:", finalBill);
+//     }
+// }
+
+// calculateBill();
+
+
+
+
+// Task 4: Login Authentication
+
+// let username = "admin";
+// let password = "12345";
+
+// let loginResult =
+// (username === "admin" && password === "12345")
+// ? "Login Success"
+// : "Invalid Credentials";
+
+// console.log(loginResult);
+
+
+
+
+// Task 5: Traffic Signal System
+
+// let signal = "Green";
+
+// switch(signal){
+//     case "Red":
+//         console.log("Stop");
+//         break;
+
+//     case "Yellow":
+//         console.log("Ready");
+//         break;
+
+//     case "Green":
+//         console.log("Go");
+//         break;
+
+//     default:
+//         console.log("Invalid Signal");
+// }
+
+
+
+
+// Task 6: ATM Withdrawal System
+
+// let balance = 10000;
+// let withdrawAmount = 3000;
+
+// if(withdrawAmount <= balance){
+//     balance -= withdrawAmount;
+//     console.log("Withdrawal Successful");
+//     console.log("Remaining Balance:", balance);
+// }
+// else{
+//     console.log("Insufficient Balance");
+// }
+
+
+
+
+// Task 7: Online Food Order
+
+// function delivered(){
+//     console.log("Food Delivered");
+// }
+
+// function preparing(callback){
+//     console.log("Food Preparing");
+//     callback();
+// }
+
+// function orderPlaced(callback){
+//     console.log("Order Received");
+//     callback(delivered);
+// }
+
+// orderPlaced(preparing);
+
+
+
+
+// Task 8: Cashback Generator
+
+// function* cashbackGenerator(){
+//     yield "10% Cashback";
+//     yield "20% Cashback";
+//     yield "50% Cashback";
+//     yield "Better Luck Next Time";
+// }
+
+// let offer = cashbackGenerator();
+
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+// console.log(offer.next().value);
+
+
+
+
+// Task 9: Hospital Patient Check
+
+// let age = 25;
+// let weight = 60;
+
+// if(age > 18){
+//     if(weight > 50){
+//         console.log("Eligible For Treatment");
+//     }
+//     else{
+//         console.log("Not Eligible");
+//     }
+// }
+// else{
+//     console.log("Not Eligible");
+// }
+
+
+
+
+// Task 10: Mini Employee Portal
+
+// let employeeList = [
+//     {id:101,name:"Naveen",salary:30000},
+//     {id:102,name:"John",salary:60000}
+// ];
+
+// function addEmployee(id,name,salary){
+//     employeeList.push({id,name,salary});
+// }
+
+// function viewEmployees(){
+//     for(let emp of employeeList){
+//         console.log(emp);
+//     }
+// }
+
+// function calculateBonus(){
+//     for(let emp of employeeList){
+//         if(emp.salary > 30000){
+//             console.log(emp.name + " Eligible For Bonus");
+//         }else{
+//             console.log(emp.name + " Not Eligible For Bonus");
+//         }
+//     }
+// }
+
+// function searchEmployee(id){
+//     let emp = employeeList.find(e => e.id === id);
+//     console.log(emp);
+// }
+
+// function deleteEmployee(id){
+//     employeeList = employeeList.filter(e => e.id !== id);
+// }
+
+// function totalEmployees(){
+//     console.log("Total Employees:", employeeList.length);
+// }
+
+// addEmployee(103,"Rahul",45000);
+// viewEmployees();
+// calculateBonus();
+// searchEmployee(102);
+// deleteEmployee(101);
+// totalEmployees();
+
+
+
+
+
+
+
+
+
+
+
+
+//Task day5
+
+// Task 1: Employee Salary
+
+// function yearlySalary(monthlySalary) {
+//     return monthlySalary * 12;
+// }
+
+// console.log("Yearly Salary : ₹" + yearlySalary(45000));
+
+
+
+
+// Task 2: Student Pass or Fail
+
+// function checkResult(marks) {
+//     if (marks >= 35) {
+//         return "Pass";
+//     } else {
+//         return "Fail";
+//     }
+// }
+// console.log(checkResult(72));
+
+
+
+
+// Task 3: Food Bill
+
+// function totalBill(price, quantity) {
+//     return price * quantity;
+// }
+
+// console.log("Total Bill : ₹" + totalBill(180, 3));
+
+
+
+
+// Task 4: Welcome Employee
+
+// function welcomeEmployee(name, department) {
+//     console.log("Welcome " + name);
+//     console.log("Department : " + department);
+// }
+
+// welcomeEmployee("Naveen", "Development");
+
+
+
+
+// Task 5: Shopping Discount
+
+// function finalAmount(price, discount) {
+//     return price - discount;
+// }
+
+// console.log("Final Amount : ₹" + finalAmount(5000, 500));
+
+
+
+
+// Task 6: Company Login (Callback)
+
+// function login(callback) {
+//     console.log("Login Successful");
+//     callback();
+// }
+
+// function dashboard() {
+//     console.log("Loading Dashboard...");
+// }
+
+// login(dashboard);
+
+
+
+
+// Task 7: Food Delivery (Higher Order Function)
+
+// function delivery(process) {
+//     process();
+// }
+
+// function orderStatus() {
+//     console.log("Order Received");
+//     console.log("Preparing Food");
+//     console.log("Out for Delivery");
+//     console.log("Delivered");
+// }
+
+// delivery(orderStatus);
+
+
+
+
+
+// Task 8: Lucky Draw (Generator)
+
+// function* coupons() {
+//     yield "10%";
+//     yield "20%";
+//     yield "50%";
+//     yield "Better Luck Next Time";
+// }
+
+// let coupon = coupons();
+
+// console.log(coupon.next().value);
+// console.log(coupon.next().value);
+// console.log(coupon.next().value);
+// console.log(coupon.next().value);
+
+
+
+
+//Task 9: Employee Bonus (Currying)
+
+// function bonus(salary) {
+//     return function (bonusAmount) {
+//         console.log("Total Salary : " + (salary + bonusAmount));
+//     };
+// }
+
+// bonus(50000)(5000);
+
+
+
+
+
+// Task 10: Merge Employee Details
+
+// let employeePersonal = {
+//     name: "Naveen",
+//     age: 23
+// };
+
+// let employeeOffice = {
+//     id: 101,
+//     department: "Development"
+// };
+
+// let employee = {
+//     ...employeePersonal,
+//     ...employeeOffice
+// };
+
+// console.log(employee);
+
+
+// Task 11: Shopping Cart
+
+// let cart1 = ["Mobile", "Laptop"];
+// let cart2 = ["Headphone", "Mouse"];
+
+// let cart = [...cart1, ...cart2];
+
+// console.log(cart);
+
+
+
+
+// Task 12: Student Marks (Rest Operator)
+
+// function student(name, ...marks) {
+//     let total = marks.reduce((sum, mark) => sum + mark, 0);
+//     let average = total / marks.length;
+
+//     console.log("Student : " + name);
+//     console.log("Total Marks : " + total);
+//     console.log("Average : " + average);
+// }
+
+// student("Naveen", 90, 85, 88, 95);
+
+
+
+
+// Task 13: Product Details
+
+// let product = {
+//     name: "Laptop",
+//     price: 65000,
+//     brand: "Dell",
+//     stock: 20
+// };
+
+// let { name, price } = product;
+
+// console.log("Name :", name);
+// console.log("Price :", price);
+
+
+
+
+// Task 14: Customer Details
+
+// let customer = [101, "Naveen", "Chennai", 9876543210];
+
+// let [id, customerName, city] = customer;
+
+// console.log("ID :", id);
+// console.log("Name :", customerName);
+// console.log("City :", city);
+
+
+
+
+// Task 15: Add Product
+
+// let cartItems = ["Mobile", "Laptop"];
+
+// cartItems.push("Headphone");
+
+// console.log(cartItems);
+
+
+
+
+// Task 16: Remove Last Product
+
+// let products = ["Mobile", "Laptop", "Headphone"];
+
+// products.pop();
+
+// console.log(products);
+
+
+
+
+// Task 17: Replace Employee
+
+// let employees = ["Rahul", "Arun", "John", "David"];
+
+// employees.splice(2, 1, "Naveen");
+
+// console.log(employees);
+
+
+
+
+// Task 18: Search Product
+
+// let productList = ["Mouse", "Keyboard", "Monitor", "Laptop"];
+
+// console.log(productList.includes("Laptop"));
+
+
+
+
+// Task 19: Employee Ranking
+
+// let salaries = [25000, 45000, 30000, 70000];
+
+// salaries.sort((a, b) => a - b);
+
+// console.log(salaries);
+
+
+
+
+// Task 20: Reverse Chat Messages
+
+// let messages = ["Hi", "Hello", "How are you?", "Good Morning"];
+
+// messages.reverse();
+
+// console.log(messages);
+
+
+
+
+// // Bonus Task: Employee Management System
+
+
+// let employees = [
+//     {
+//         id: 101,
+//         name: "Naveen",
+//         department: "Development",
+//         salary: 50000,
+//         bonus: 5000
+//     },
+//     {
+//         id: 102,
+//         name: "Rahul",
+//         department: "Testing",
+//         salary: 40000,
+//         bonus: 4000
+//     },
+//     {
+//         id: 103,
+//         name: "Arun",
+//         department: "HR",
+//         salary: 35000,
+//         bonus: 3000
+//     }
+// ];
+
+// employees.push({
+//     id: 104,
+//     name: "David",
+//     department: "Support",
+//     salary: 30000,
+//     bonus: 2000
+// });
+
+// console.log("Employee Added Successfully");
+
+// console.log("Employee List");
+// console.log(employees);
+
+// let employeeId = employees.find(emp => emp.id === 102);
+
+// console.log("Search Employee by ID");
+// console.log(employeeId);
+
+// console.log("Salary + Bonus");
+
+// employees.forEach(emp => {
+//     console.log(emp.name + " : " + (emp.salary + emp.bonus));
+// });
+
+// let index = employees.findIndex(emp => emp.id === 104);
+
+// employees.splice(index, 1);
+
+// console.log("Employee Removed Successfully");
+// console.log(employees);
+
+// employees.sort((a, b) => a.salary - b.salary);
+
+// console.log("Employees Sorted by Salary");
+// console.log(employees);
+
+// let employeeName = employees.find(emp => emp.name === "Naveen");
+
+// console.log("Find Employee by Name");
+// console.log(employeeName);
+
+// let { id, name, department, salary } = employees.find(emp => emp.id === 101);
+
+// console.log("Employee Details");
+// console.log("ID :", id);
+// console.log("Name :", name);
+// console.log("Department :", department);
+// console.log("Salary :", salary);
 
 
 
